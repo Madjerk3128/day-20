@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0418">
+<title>Day 20 · The Mirror of You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="fb"></div>
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<button id="m" type="button" aria-label="Toggle music" aria-pressed="false">
+  <svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/><path class="sl" d="M3 3l18 18"/></svg>
+</button>
+<main id="ui">
+  <div id="t" aria-live="polite"></div>
+  <button id="b" class="gb" type="button"></button>
+</main>
+<div id="L" role="dialog" aria-label="A letter for Netraa"></div>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center;color:#fff;text-align:center;padding:24px">Please enable JavaScript to open Netraa's surprise.</p></noscript>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
